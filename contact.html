@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Security Owner</title>
+  <meta name="description" content="Contact Security Owner for cybersecurity consultations. Located in Glen Oaks, New York. Email us at info@securityowner.com.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+</head>
+<body class="grid-bg">
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Security Owner Logo">
+    <span>Security<br>Owner<small>Own Your Defense</small></span>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html" class="nav-cta active">Contact Us</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero grid-bg">
+  <div class="section-label">Get In Touch</div>
+  <h1>Contact Security Owner</h1>
+  <p>Ready to strengthen your security posture? Send us an inquiry and our team will respond within 24 hours to discuss how we can help.</p>
+</div>
+
+<!-- CONTACT MAIN -->
+<section>
+  <div class="contact-section">
+
+    <!-- INFO COL -->
+    <div class="contact-info reveal">
+      <h3>Reach Out To Us</h3>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-text">
+          <strong>Office Address</strong>
+          <p>260-22 75th Avenue, 1st Floor<br>Glen Oaks, New York 11004<br>United States</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📧</div>
+        <div class="contact-detail-text">
+          <strong>Email</strong>
+          <p><a href="mailto:info@securityowner.com" style="color:var(--primary); text-decoration:none;">info@securityowner.com</a></p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🕐</div>
+        <div class="contact-detail-text">
+          <strong>Business Hours</strong>
+          <p>Monday – Friday: 9:00 AM – 6:00 PM EST<br>Security inquiries: 24/7</p>
+        </div>
+      </div>
+
+      <div class="contact-detail" style="border:none;">
+        <div class="contact-detail-icon">🛡️</div>
+        <div class="contact-detail-text">
+          <strong>What to Expect</strong>
+          <p>We respond to all inquiries within 24 business hours. For critical security incidents, please mark your message as urgent and we will prioritize your response.</p>
+        </div>
+      </div>
+
+      <!-- Services quick links -->
+      <div style="margin-top:2rem;">
+        <p style="font-family:'Rajdhani',sans-serif; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--text-muted); margin-bottom:0.75rem;">Services We Offer</p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <span class="tag">Web App Security</span>
+          <span class="tag">PTaaS</span>
+          <span class="tag">Network Pentesting</span>
+          <span class="tag">Red Teaming</span>
+          <span class="tag">API Security</span>
+          <span class="tag">Cloud Security</span>
+          <span class="tag">Vuln Assessment</span>
+          <span class="tag">PKI</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM COL -->
+    <div class="reveal">
+
+      
+
+          <div class="alert alert-success">✅ Your enquiry has been sent successfully! We'll be in touch within 24 hours.</div>
+
+          <div class="alert alert-error">❌ Something went wrong. Please try again or email us directly at info@securityowner.com</div>
+
+
+
+      <div id="alertBox"></div>
+      <form action="send_enquiry.php" method="POST" id="contactForm" novalidate>
+        <input type="hidden" name="csrf_token" value="">
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="first_name">First Name *</label>
+            <input type="text" id="first_name" name="first_name" required placeholder="John" maxlength="50">
+          </div>
+          <div class="form-group">
+            <label for="last_name">Last Name *</label>
+            <input type="text" id="last_name" name="last_name" required placeholder="Smith" maxlength="50">
+          </div>
+          <div class="form-group">
+            <label for="email">Business Email *</label>
+            <input type="email" id="email" name="email" required placeholder="john@company.com" maxlength="100">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" maxlength="20">
+          </div>
+          <div class="form-group full-width">
+            <label for="company">Company / Organization *</label>
+            <input type="text" id="company" name="company" required placeholder="Your company name" maxlength="100">
+          </div>
+          <div class="form-group">
+            <label for="industry">Industry</label>
+            <select id="industry" name="industry">
+              <option value="">Select your industry</option>
+              <option value="banking">Banking & Financial Services</option>
+              <option value="government">Government / Public Sector</option>
+              <option value="aerospace">Aerospace</option>
+              <option value="healthcare">Healthcare</option>
+              <option value="travel">Travel & Hospitality</option>
+              <option value="ecommerce">E-Commerce & Retail</option>
+              <option value="manufacturing">Manufacturing</option>
+              <option value="telecom">Telecommunications</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option value="web-app">Web Application Security</option>
+              <option value="ptaas">PTaaS</option>
+              <option value="network">Network Penetration Testing</option>
+              <option value="red-team">Red Teaming</option>
+              <option value="api">API Security Testing</option>
+              <option value="cloud">Cloud Security</option>
+              <option value="vuln">Vulnerability Assessment</option>
+              <option value="pki">PKI / Public Key Infrastructure</option>
+              <option value="multiple">Multiple Services</option>
+              <option value="consultation">General Consultation</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="message">Tell Us About Your Security Needs *</label>
+            <textarea id="message" name="message" required placeholder="Describe your environment, current challenges, timeline, or any specific concerns you'd like us to address..." maxlength="2000"></textarea>
+          </div>
+
+          <!-- Honeypot for spam -->
+          <div class="form-group full-width" style="display:none;" aria-hidden="true">
+            <label for="website">Leave blank</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-group full-width">
+            <label style="display:flex; align-items:flex-start; gap:0.75rem; cursor:pointer; color:var(--text-muted); font-size:0.85rem; letter-spacing:normal; text-transform:none; line-height:1.5;">
+              <input type="checkbox" name="consent" required style="margin-top:3px; accent-color:var(--primary); min-width:16px; min-height:16px;">
+              I consent to Security Owner collecting and using this information to respond to my enquiry. I understand my data will not be shared with third parties.
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%; padding:1rem; font-size:1rem; margin-top:0.5rem; cursor:pointer; font-family:'Rajdhani',sans-serif; font-weight:700;">
+          Send Enquiry →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAP SECTION -->
+  <div style="max-width:1200px; margin:4rem auto 0;">
+    <div class="section-label" style="justify-content:flex-start; margin-bottom:1rem;">Our Location</div>
+    <h3 style="font-family:'Orbitron',monospace; color:#fff; margin-bottom:1.5rem;">Find Us in Glen Oaks, New York</h3>
+
+    <div class="map-section">
+      <iframe
+        title="Security Owner Office Location"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3020.3!2d-73.7088!3d40.7419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c26063b1b91a43%3A0x6c2e45faa9c28c76!2s260-22%2075th%20Ave%2C%20Glen%20Oaks%2C%20NY%2011004!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin-top:1rem;">
+      <div class="card" style="padding:1.25rem;">
+        <p style="font-family:'Rajdhani',sans-serif; font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:0.4rem;">Address</p>
+        <p style="color:var(--text-muted); font-size:0.9rem;">260-22 75th Avenue, 1st Floor<br>Glen Oaks, NY 11004</p>
+      </div>
+      <div class="card" style="padding:1.25rem;">
+        <p style="font-family:'Rajdhani',sans-serif; font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:0.4rem;">State</p>
+        <p style="color:var(--text-muted); font-size:0.9rem;">New York, United States</p>
+      </div>
+      <div class="card" style="padding:1.25rem;">
+        <p style="font-family:'Rajdhani',sans-serif; font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:0.4rem;">Email</p>
+        <p style="color:var(--text-muted); font-size:0.9rem;"><a href="mailto:info@securityowner.com" style="color:var(--primary);">info@securityowner.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="logo.jpg" alt="Security Owner">
+      <p>Security Owner is a New York-based cybersecurity startup delivering expert-level security services to organizations across critical industries.</p>
+      <div class="footer-tagline">⚡ OWN YOUR DEFENSE</div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Web App Security</a></li>
+        <li><a href="services.html">PTaaS</a></li>
+        <li><a href="services.html">Network Pentesting</a></li>
+        <li><a href="services.html">Red Teaming</a></li>
+        <li><a href="services.html">Cloud Security</a></li>
+        <li><a href="services.html">PKI</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:info@securityowner.com">info@securityowner.com</a></li>
+        <li><a href="#">260-22 75th Ave, 1FL</a></li>
+        <li><a href="#">Glen Oaks, NY 11004</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Security Owner. All rights reserved.</span>
+    <span style="font-family:'Rajdhani',sans-serif; letter-spacing:0.1em;">PROTECT · DEFEND · SECURE</span>
+  </div>
+</footer>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 80);
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => io.observe(r));
+
+// Client-side form validation
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  const required = ['first_name','last_name','email','company','message'];
+  let valid = true;
+  required.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el.value.trim()) {
+      el.style.borderColor = 'var(--accent)';
+      valid = false;
+    } else {
+      el.style.borderColor = '';
+    }
+  });
+  if (!valid) {
+    e.preventDefault();
+    alert('Please fill in all required fields.');
+  }
+});
+
+// Show status message from URL param
+const urlParams = new URLSearchParams(window.location.search);
+const status = urlParams.get('status');
+const alertBox = document.getElementById('alertBox');
+if (alertBox && status === 'success') {
+  alertBox.innerHTML = '<div class="alert alert-success">✅ Your enquiry was sent successfully! We will be in touch within 24 hours.</div>';
+} else if (alertBox && status === 'error') {
+  alertBox.innerHTML = '<div class="alert alert-error">❌ Something went wrong. Please try again or email us directly at <a href="mailto:info@securityowner.com" style="color:var(--accent)">info@securityowner.com</a></div>';
+}
+
+</script>
+</body>
+</html>

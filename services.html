@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Security Owner</title>
+  <meta name="description" content="Comprehensive cybersecurity services including Web Application Security, PTaaS, Network Pentesting, Red Teaming, API Security, Cloud Security, Vulnerability Assessments, and PKI.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+</head>
+<body class="grid-bg">
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Security Owner Logo">
+    <span>Security<br>Owner<small>Own Your Defense</small></span>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero grid-bg">
+  <div class="section-label">What We Offer</div>
+  <h1>Our Security Services</h1>
+  <p>End-to-end cybersecurity capabilities crafted by specialists to protect your organization against modern and sophisticated threats. Every engagement is tailored, rigorous, and built around your unique risk landscape.</p>
+</div>
+
+<!-- SERVICES -->
+<section>
+  <div style="display:flex; flex-direction:column; gap:2rem; max-width:1100px; margin:0 auto;">
+
+    <!-- 1 Web App Security -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🌐</div>
+      <div class="service-body">
+        <h3>Web Application Security</h3>
+        <p>Web applications are the primary attack surface for most organizations. Our web application security assessments go far beyond automated scanning. We conduct in-depth manual testing aligned with the OWASP Top 10 and SANS CWE Top 25, examining your application's authentication flows, session management, input validation, business logic, and access controls. We identify vulnerabilities like SQL injection, XSS, CSRF, IDOR, and server-side request forgery — then provide developers with precise, actionable remediation guidance to eliminate the risk at the root.</p>
+        <div class="service-tags">
+          <span class="tag">OWASP Top 10</span>
+          <span class="tag">Manual Testing</span>
+          <span class="tag">Business Logic Flaws</span>
+          <span class="tag">Auth & Session Review</span>
+          <span class="tag">Remediation Guidance</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 PTaaS -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🎯</div>
+      <div class="service-body">
+        <h3>PTaaS — Penetration Testing as a Service</h3>
+        <p>Traditional point-in-time penetration tests leave organizations blind between engagements. Our Penetration Testing as a Service (PTaaS) model delivers continuous security testing integrated directly into your development lifecycle. You get on-demand access to our expert security team, real-time visibility into findings through a unified dashboard, and retesting capabilities to verify every fix. PTaaS enables security and development teams to collaborate seamlessly, reducing the window of exposure as code ships — not months after.</p>
+        <div class="service-tags">
+          <span class="tag">Continuous Testing</span>
+          <span class="tag">Real-Time Dashboard</span>
+          <span class="tag">Dev Integration</span>
+          <span class="tag">On-Demand Retesting</span>
+          <span class="tag">SDLC Security</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Network Pentesting -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🔗</div>
+      <div class="service-body">
+        <h3>Network Penetration Testing</h3>
+        <p>Your network is the backbone of your operations — and a primary target for attackers. Our network penetration testing covers both internal and external environments, simulating the tactics, techniques, and procedures (TTPs) of real adversaries. We identify open attack vectors, misconfigurations, weak credentials, unpatched systems, and lateral movement opportunities. Our team performs network mapping, service enumeration, exploitation, and post-exploitation to demonstrate the true impact of discovered vulnerabilities and help you harden your perimeter and internal segments alike.</p>
+        <div class="service-tags">
+          <span class="tag">Internal & External</span>
+          <span class="tag">Lateral Movement</span>
+          <span class="tag">Network Enumeration</span>
+          <span class="tag">Firewall Review</span>
+          <span class="tag">Patch Gap Analysis</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Red Teaming -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🔴</div>
+      <div class="service-body">
+        <h3>Red Teaming</h3>
+        <p>A red team engagement is the ultimate test of your organization's security resilience. Unlike traditional pentesting, red teaming simulates a full advanced persistent threat (APT) scenario — combining social engineering, physical intrusion, network attacks, and custom malware to test not just your technical defenses but your people and processes too. Our red team operators use real-world adversary playbooks to challenge your blue team's detection and incident response capabilities. The result is an honest, unbiased view of how your organization would withstand a determined attack.</p>
+        <div class="service-tags">
+          <span class="tag">APT Simulation</span>
+          <span class="tag">Social Engineering</span>
+          <span class="tag">Physical Security</span>
+          <span class="tag">C2 Infrastructure</span>
+          <span class="tag">IR Testing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 API Security -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">⚡</div>
+      <div class="service-body">
+        <h3>API Security Testing</h3>
+        <p>APIs are the connective tissue of modern applications, and increasingly the preferred attack vector for cybercriminals. Our API security assessments are built around the OWASP API Security Top 10 framework, covering broken object level authorization (BOLA), excessive data exposure, lack of resource rate limiting, and injection vulnerabilities. We test REST, SOAP, GraphQL, and gRPC APIs — reviewing authentication mechanisms, authorization logic, data exposure, and business function abuse. Every finding includes a risk-ranked remediation plan for your development team.</p>
+        <div class="service-tags">
+          <span class="tag">OWASP API Top 10</span>
+          <span class="tag">REST / GraphQL / gRPC</span>
+          <span class="tag">Auth Review</span>
+          <span class="tag">Data Exposure</span>
+          <span class="tag">Rate Limiting Tests</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 Cloud Security -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">☁️</div>
+      <div class="service-body">
+        <h3>Cloud Security Assessment</h3>
+        <p>Cloud environments introduce new attack surfaces that traditional security models weren't designed to address. Our cloud security assessments cover configuration audits, IAM privilege escalation paths, storage bucket exposure, misconfigured security groups, encryption gaps, logging deficiencies, and cross-account trust vulnerabilities. We support AWS, Microsoft Azure, and Google Cloud Platform environments, delivering a comprehensive cloud security posture management (CSPM) review aligned with CIS Benchmarks and cloud provider security frameworks. We help you build securely, and stay secure as you scale.</p>
+        <div class="service-tags">
+          <span class="tag">AWS / Azure / GCP</span>
+          <span class="tag">IAM Review</span>
+          <span class="tag">CIS Benchmarks</span>
+          <span class="tag">Misconfig Audits</span>
+          <span class="tag">CSPM</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 Vulnerability Assessments -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🔍</div>
+      <div class="service-body">
+        <h3>Vulnerability Assessments</h3>
+        <p>Not every organization needs a full penetration test — but every organization needs to know its vulnerabilities. Our vulnerability assessment service provides comprehensive scanning and expert analysis across your infrastructure, applications, and cloud environments. We combine enterprise-grade scanning tools with manual validation to eliminate false positives, then risk-rank every finding using CVSS scoring and business context. You receive a prioritized remediation roadmap that helps your team focus where it matters most — reducing your attack surface systematically and efficiently.</p>
+        <div class="service-tags">
+          <span class="tag">CVSS Risk Scoring</span>
+          <span class="tag">Infra & App Scanning</span>
+          <span class="tag">False Positive Reduction</span>
+          <span class="tag">Remediation Roadmap</span>
+          <span class="tag">Continuous Monitoring</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 PKI -->
+    <div class="service-card reveal">
+      <div class="service-icon-col">🔑</div>
+      <div class="service-body">
+        <h3>PKI — Public Key Infrastructure</h3>
+        <p>Public Key Infrastructure is the trust backbone of your digital environment — from TLS certificates securing your web traffic to internal certificates authenticating devices and users. Our PKI services cover design, implementation review, and full audit of your certificate authority hierarchy, certificate lifecycle management processes, and cryptographic controls. We identify certificate sprawl, weak algorithms, improper trust chains, and expired or misused certificates. We also support organizations working with Keyfactor and similar PKI platforms, helping ensure your digital trust fabric is properly governed, auditable, and resilient.</p>
+        <div class="service-tags">
+          <span class="tag">CA Hierarchy Design</span>
+          <span class="tag">Certificate Lifecycle</span>
+          <span class="tag">Keyfactor Integration</span>
+          <span class="tag">Crypto Review</span>
+          <span class="tag">Trust Chain Audit</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section style="background:var(--bg-mid);">
+  <div class="section-header">
+    <div class="section-label">How We Work</div>
+    <h2>Our Engagement Process</h2>
+    <p>A structured, transparent methodology from first contact to final remediation — ensuring measurable outcomes every time.</p>
+  </div>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; max-width:1100px; margin:0 auto;">
+    <div class="card reveal" style="text-align:center;">
+      <div style="font-family:'Orbitron',monospace; font-size:2rem; color:var(--primary); margin-bottom:0.5rem;">01</div>
+      <h3>Discovery</h3>
+      <p>Define scope, objectives, and rules of engagement with your team.</p>
+    </div>
+    <div class="card reveal" style="text-align:center;">
+      <div style="font-family:'Orbitron',monospace; font-size:2rem; color:var(--primary); margin-bottom:0.5rem;">02</div>
+      <h3>Reconnaissance</h3>
+      <p>Intelligence gathering and attack surface mapping before active testing.</p>
+    </div>
+    <div class="card reveal" style="text-align:center;">
+      <div style="font-family:'Orbitron',monospace; font-size:2rem; color:var(--primary); margin-bottom:0.5rem;">03</div>
+      <h3>Exploitation</h3>
+      <p>Manual exploitation of identified vulnerabilities to demonstrate real impact.</p>
+    </div>
+    <div class="card reveal" style="text-align:center;">
+      <div style="font-family:'Orbitron',monospace; font-size:2rem; color:var(--primary); margin-bottom:0.5rem;">04</div>
+      <h3>Reporting</h3>
+      <p>Detailed findings with risk ratings and prioritized remediation steps.</p>
+    </div>
+    <div class="card reveal" style="text-align:center;">
+      <div style="font-family:'Orbitron',monospace; font-size:2rem; color:var(--primary); margin-bottom:0.5rem;">05</div>
+      <h3>Remediation</h3>
+      <p>Guidance and support during remediation, with follow-up retesting included.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="text-align:center;">
+  <div class="section-label">Get Protected</div>
+  <h2 style="font-family:'Orbitron',monospace; font-size:clamp(1.8rem,3vw,2.5rem); color:#fff; margin-bottom:1rem;">Ready to Secure Your Organization?</h2>
+  <p style="color:var(--text-muted); max-width:500px; margin:0 auto 2.5rem;">Let's discuss your security challenges and build the right assessment plan for your environment.</p>
+  <a href="contact.html" class="btn-primary">Request a Quote</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="logo.jpg" alt="Security Owner">
+      <p>Security Owner is a New York-based cybersecurity startup delivering expert-level security services to organizations across critical industries.</p>
+      <div class="footer-tagline">⚡ OWN YOUR DEFENSE</div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Web App Security</a></li>
+        <li><a href="services.html">PTaaS</a></li>
+        <li><a href="services.html">Network Pentesting</a></li>
+        <li><a href="services.html">Red Teaming</a></li>
+        <li><a href="services.html">API Security</a></li>
+        <li><a href="services.html">Cloud Security</a></li>
+        <li><a href="services.html">Vulnerability Assessments</a></li>
+        <li><a href="services.html">PKI</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:info@securityowner.com">info@securityowner.com</a></li>
+        <li><a href="#">260-22 75th Ave, 1FL</a></li>
+        <li><a href="#">Glen Oaks, NY 11004</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Security Owner. All rights reserved.</span>
+    <span style="font-family:'Rajdhani',sans-serif; letter-spacing:0.1em;">PROTECT · DEFEND · SECURE</span>
+  </div>
+</footer>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 80);
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => io.observe(r));
+</script>
+</body>
+</html>
