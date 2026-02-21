@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Owner | Own Your Defense</title>
+  <meta name="description" content="Security Owner – Cybersecurity startup specializing in penetration testing, red teaming, cloud security, and more. Own Your Defense.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+</head>
+<body class="grid-bg">
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Security Owner Logo">
+    <span>Security<br>Owner<small>Own Your Defense</small></span>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-circuit"></div>
+
+  <!-- Floating particles -->
+  <div style="position:absolute;inset:0;pointer-events:none;" id="particles"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">🛡️ Cybersecurity Startup • New York</div>
+    <img src="logo.jpg" alt="Security Owner" class="hero-logo">
+    <h1>
+      <span class="line1">SECURITY</span>
+      <span class="line2">OWNER</span>
+    </h1>
+    <div class="hero-tagline">— Own Your Defense —</div>
+    <p>Next-generation cybersecurity solutions designed to protect your organization from evolving threats. We arm businesses with expert-level security services.</p>
+    <div class="hero-buttons">
+      <a href="services.html" class="btn-primary">Explore Services</a>
+      <a href="contact.html" class="btn-outline">Get Assessment</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <h3>8+</h3>
+    <p>Security Services</p>
+  </div>
+  <div class="stat-item">
+    <h3>8+</h3>
+    <p>Industry Verticals</p>
+  </div>
+  <div class="stat-item">
+    <h3>100%</h3>
+    <p>Client Focused</p>
+  </div>
+  <div class="stat-item">
+    <h3>24/7</h3>
+    <p>Security Support</p>
+  </div>
+</div>
+
+<!-- SERVICES OVERVIEW -->
+<section style="background: var(--bg-mid);">
+  <div class="section-header">
+    <div class="section-label">What We Do</div>
+    <h2>Our Core Services</h2>
+    <p>Comprehensive cybersecurity solutions tailored for modern threats. From web application testing to cloud security — we've got you covered.</p>
+  </div>
+
+  <div class="cards-grid">
+    <div class="card reveal">
+      <span class="card-icon">🌐</span>
+      <h3>Web Application Security</h3>
+      <p>In-depth security assessments of web applications to identify and remediate OWASP Top 10 vulnerabilities before attackers exploit them.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">🎯</span>
+      <h3>PTaaS</h3>
+      <p>Penetration Testing as a Service — continuous, on-demand penetration testing integrated seamlessly into your development pipeline.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">🔗</span>
+      <h3>Network Pentesting</h3>
+      <p>Comprehensive internal and external network security assessments to uncover exposures in your infrastructure before adversaries do.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">🔴</span>
+      <h3>Red Teaming</h3>
+      <p>Real-world adversary simulations to test your detection and response capabilities against sophisticated attack scenarios.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">⚡</span>
+      <h3>API Security</h3>
+      <p>Rigorous API security testing using OWASP API Top 10 methodology to secure your digital integrations and data flows.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">☁️</span>
+      <h3>Cloud Security</h3>
+      <p>Cloud configuration audits, IAM reviews, and security posture assessments across AWS, Azure, and Google Cloud environments.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">🔍</span>
+      <h3>Vulnerability Assessments</h3>
+      <p>Systematic vulnerability scanning and risk prioritization to help your team focus remediation efforts where they matter most.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal">
+      <span class="card-icon">🔑</span>
+      <h3>PKI / Infrastructure</h3>
+      <p>Public Key Infrastructure design, implementation, and auditing to ensure secure communications and digital trust within your organization.</p>
+      <div class="card-corner"></div>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top: 3rem;">
+    <a href="services.html" class="btn-primary">View All Services</a>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section>
+  <div class="section-header">
+    <div class="section-label">Why Security Owner</div>
+    <h2>Defense Starts With Expertise</h2>
+    <p>We are a specialized cybersecurity startup built on a foundation of technical excellence and deep industry knowledge.</p>
+  </div>
+
+  <div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:2rem;">
+    <div class="card reveal scan-line">
+      <span class="card-icon">🎯</span>
+      <h3>Startup Agility</h3>
+      <p>Unlike large firms, we move fast, adapt quickly, and deliver personalized attention to every client engagement.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal scan-line">
+      <span class="card-icon">🛡️</span>
+      <h3>Attacker Mindset</h3>
+      <p>Our team thinks like adversaries — because understanding how attackers operate is the foundation of true defense.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal scan-line">
+      <span class="card-icon">📊</span>
+      <h3>Actionable Reports</h3>
+      <p>Clear, prioritized findings with step-by-step remediation guidance — no jargon overload, just results.</p>
+      <div class="card-corner"></div>
+    </div>
+    <div class="card reveal scan-line">
+      <span class="card-icon">🤝</span>
+      <h3>Long-Term Partnership</h3>
+      <p>We are not a one-time vendor. We build lasting relationships to continuously elevate your security posture.</p>
+      <div class="card-corner"></div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES TEASER -->
+<section style="background: var(--bg-mid);">
+  <div class="section-header">
+    <div class="section-label">Industries We Serve</div>
+    <h2>Protecting Every Sector</h2>
+    <p>From banking and healthcare to aerospace and telecommunications — our security expertise spans the full breadth of critical industries.</p>
+  </div>
+
+  <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; max-width:900px; margin:0 auto 3rem;">
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">🏦 Banking & Finance</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">🏛️ Government</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">✈️ Aerospace</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">🏥 Healthcare</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">✈️ Travel</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">🛒 E-Commerce</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">🏭 Manufacturing</span>
+    <span class="tag" style="font-size:0.9rem; padding:0.6rem 1.2rem;">📡 Telecom</span>
+  </div>
+
+  <div style="text-align:center;">
+    <a href="industries.html" class="btn-outline">Explore Industries</a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="text-align:center; position:relative; overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%, rgba(0,100,200,0.15) 0%, transparent 70%);pointer-events:none;"></div>
+  <div class="section-label">Get Started</div>
+  <h2 style="font-family:'Orbitron',monospace; font-size:clamp(2rem,4vw,3rem); color:#fff; margin-bottom:1rem;">Ready to Own Your Defense?</h2>
+  <p style="color:var(--text-muted); max-width:500px; margin:0 auto 2.5rem;">Take the first step toward a stronger security posture. Our team is ready to assess, advise, and protect.</p>
+  <a href="contact.html" class="btn-primary" style="font-size:1.1rem;">Schedule Free Consultation</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="logo.jpg" alt="Security Owner">
+      <p>Security Owner is a New York-based cybersecurity startup delivering expert-level security services to organizations across critical industries.</p>
+      <div class="footer-tagline">⚡ OWN YOUR DEFENSE</div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Web App Security</a></li>
+        <li><a href="services.html">PTaaS</a></li>
+        <li><a href="services.html">Network Pentesting</a></li>
+        <li><a href="services.html">Red Teaming</a></li>
+        <li><a href="services.html">API Security</a></li>
+        <li><a href="services.html">Cloud Security</a></li>
+        <li><a href="services.html">Vulnerability Assessments</a></li>
+        <li><a href="services.html">PKI</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:info@securityowner.com">info@securityowner.com</a></li>
+        <li><a href="#">260-22 75th Ave, 1FL</a></li>
+        <li><a href="#">Glen Oaks, NY 11004</a></li>
+        <li><a href="#">United States</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Security Owner. All rights reserved.</span>
+    <span style="font-family:'Rajdhani',sans-serif; letter-spacing:0.1em;">PROTECT · DEFEND · SECURE</span>
+  </div>
+</footer>
+
+<script>
+// Nav scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => io.observe(r));
+
+// Particles
+const pc = document.getElementById('particles');
+for (let i = 0; i < 30; i++) {
+  const p = document.createElement('div');
+  const size = Math.random() * 3 + 1;
+  p.style.cssText = `
+    position:absolute;
+    width:${size}px; height:${size}px;
+    border-radius:50%;
+    background:rgba(0,212,255,${Math.random() * 0.5 + 0.1});
+    left:${Math.random() * 100}%;
+    top:${Math.random() * 100}%;
+    animation: particleFloat ${Math.random() * 10 + 8}s ease-in-out infinite;
+    animation-delay:-${Math.random() * 10}s;
+    box-shadow: 0 0 6px rgba(0,212,255,0.4);
+  `;
+  pc.appendChild(p);
+}
+
+const style = document.createElement('style');
+style.textContent = `@keyframes particleFloat {
+  0%,100% { transform:translate(0,0) scale(1); opacity:0.3; }
+  33% { transform:translate(${Math.random()*40-20}px,${Math.random()*-40-10}px) scale(1.2); opacity:0.8; }
+  66% { transform:translate(${Math.random()*40-20}px,${Math.random()*20-10}px) scale(0.8); opacity:0.5; }
+}`;
+document.head.appendChild(style);
+</script>
+</body>
+</html>
